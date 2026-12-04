@@ -8,7 +8,11 @@
 
 The principle is simple. Following it consistently—while markets move, emotions rise and everyday responsibilities compete for attention—is harder.
 
-**The financial stakes are substantial.** SEBI found that **93% of individual equity futures and options traders in India incurred losses during FY2022–FY2024**, with aggregate losses exceeding **₹1.8 trillion over three years**. This illustrates the scale of retail-trading losses in that market; it is not a measure of U.S. SPY outcomes or proof that psychology caused those losses. [SEBI study](https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html)
+**U.S. research gives this problem a concrete context.** In the FINRA Foundation’s 2024 survey of 2,861 U.S. investors with non-retirement investment accounts, **43% of investors under 35 reported trading options**, and **62% of that age group felt they needed to take big risks to reach their financial goals**. These are self-reported behaviors and attitudes, not measured trading losses. [FINRA Foundation, *Investors in the United States*, published December 2025, pp. 1–2](https://www.finrafoundation.org/sites/finrafoundation/files/2025-11/NFCS_Investor_Survey_Report_White_Paper.pdf)
+
+**Trading more does not necessarily produce better outcomes.** Barber and Odean’s historical study of 66,465 households at a U.S. discount broker found that the most active group earned an annualized net return of **11.4%**, compared with **17.9% for the market benchmark**. The study used 1991–1996 account data and examined common stocks, not today’s SPY options market. [Barber & Odean, *The Journal of Finance*, 2000](https://faculty.haas.berkeley.edu/odean/papers%20current%20versions/individual_investor_performance_final.pdf)
+
+For this project, these findings motivate testing trading decisions against evidence and costs. They do not establish that psychology explains every loss or that automation will improve returns.
 
 The personal cost also includes time: hours watching charts, monitoring positions and reviewing decisions. **Time is a resource we cannot replenish.**
 
